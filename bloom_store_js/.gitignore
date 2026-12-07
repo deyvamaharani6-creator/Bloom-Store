@@ -1,0 +1,26 @@
+node_modules/
+.env
+ca.pem
+.vercel/
+
+# Environment dan data rahasia
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies
+node_modules/
+
+# Build Flutter
+.flutter-plugins
+.dart_tool/
+build/
+
+# Konfigurasi deployment
+.vercel/
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
